@@ -1,0 +1,406 @@
+{
+  "protocol": "drawproof-stellar/v1",
+  "network": "Stellar Testnet",
+  "network_passphrase": "Test SDF Network ; September 2015",
+  "horizon_url": "https://horizon-testnet.stellar.org",
+  "generated_at_utc": "2027-01-01T04:44:48Z",
+  "integrity_note": "This manifest contains ONLY public Stellar Testnet data: public G... addresses, transaction hashes, commitments, revealed seeds and result digests. No secret key (S...) and no GitHub token is stored or printed anywhere.",
+  "accounts": {
+    "organizer": {
+      "public_key": "GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW",
+      "role": "organizer",
+      "funded_by": "Friendbot (https://friendbot.stellar.org) \u2014 free Stellar Testnet XLM",
+      "stellar_expert_url": "https://stellar.expert/explorer/testnet/account/GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW"
+    },
+    "participant_1": {
+      "public_key": "GAZABL3H5A45BS5HPSCFZ3BGZPBUGTNQJ3LZICDSA3KXTKMO465GKOXC",
+      "role": "participant_1",
+      "funded_by": "Friendbot (https://friendbot.stellar.org) \u2014 free Stellar Testnet XLM",
+      "stellar_expert_url": "https://stellar.expert/explorer/testnet/account/GAZABL3H5A45BS5HPSCFZ3BGZPBUGTNQJ3LZICDSA3KXTKMO465GKOXC"
+    },
+    "participant_2": {
+      "public_key": "GBYEE7QJKBGJ5XCDR4DQSTP73FMFXCVTG6CRJNF7KIE7M77J5AMGKXKS",
+      "role": "participant_2",
+      "funded_by": "Friendbot (https://friendbot.stellar.org) \u2014 free Stellar Testnet XLM",
+      "stellar_expert_url": "https://stellar.expert/explorer/testnet/account/GBYEE7QJKBGJ5XCDR4DQSTP73FMFXCVTG6CRJNF7KIE7M77J5AMGKXKS"
+    },
+    "participant_3": {
+      "public_key": "GDQKSNSGLBJZSHCTAJEAOQ625BDG274KVVSQGMLQPJBOYCFBJM25RWBP",
+      "role": "participant_3",
+      "funded_by": "Friendbot (https://friendbot.stellar.org) \u2014 free Stellar Testnet XLM",
+      "stellar_expert_url": "https://stellar.expert/explorer/testnet/account/GDQKSNSGLBJZSHCTAJEAOQ625BDG274KVVSQGMLQPJBOYCFBJM25RWBP"
+    }
+  },
+  "draws": {
+    "happy_path": {
+      "draw_id": "c5a8229d",
+      "description": "Complete raffle: COMMIT -> ENTER x3 -> REVEAL -> SETTLE",
+      "winner_count": 1,
+      "commitment_sha256_of_seed": "14d5e6a5d639de729b28750d81374445dc1d55af213288549a9b4f430ae59211",
+      "seed_hex_revealed": "a3691700d7b0d691ab76e68eb740a49be7bcbdf052096fd78e44c029d632583b",
+      "participants": [
+        "GAZABL3H5A45BS5HPSCFZ3BGZPBUGTNQJ3LZICDSA3KXTKMO465GKOXC",
+        "GBYEE7QJKBGJ5XCDR4DQSTP73FMFXCVTG6CRJNF7KIE7M77J5AMGKXKS",
+        "GDQKSNSGLBJZSHCTAJEAOQ625BDG274KVVSQGMLQPJBOYCFBJM25RWBP"
+      ],
+      "winner": "GDQKSNSGLBJZSHCTAJEAOQ625BDG274KVVSQGMLQPJBOYCFBJM25RWBP",
+      "winners": [
+        "GDQKSNSGLBJZSHCTAJEAOQ625BDG274KVVSQGMLQPJBOYCFBJM25RWBP"
+      ],
+      "result_digest": "9fd4963fdf32939949e2f9f723d4304b3d26243616170a7e49451a1c04714eb7",
+      "transaction_count": 6,
+      "transactions": [
+        {
+          "event": "COMMIT",
+          "tx_hash": "ad6e2dee6a81ffd218f78fae3fc7ead4687694ec29579e23ffd884363a597fb8",
+          "ledger": 6550995,
+          "created_at": "2027-01-01T04:43:58Z",
+          "horizon_url": "https://horizon-testnet.stellar.org/transactions/ad6e2dee6a81ffd218f78fae3fc7ead4687694ec29579e23ffd884363a597fb8",
+          "stellar_expert_url": "https://stellar.expert/explorer/testnet/tx/ad6e2dee6a81ffd218f78fae3fc7ead4687694ec29579e23ffd884363a597fb8",
+          "data_key": "dp:1:c5a8229d:COMMIT:1",
+          "data_value": "14d5e6a5d639de729b28750d81374445dc1d55af213288549a9b4f430ae59211",
+          "winner_count": 1
+        },
+        {
+          "event": "ENTER",
+          "tx_hash": "3771f3f9bbf58ddcb1926964666e6509bdf565b5a4b7af6ebac33aeb957a8194",
+          "ledger": 6550996,
+          "created_at": "2027-01-01T04:44:03Z",
+          "horizon_url": "https://horizon-testnet.stellar.org/transactions/3771f3f9bbf58ddcb1926964666e6509bdf565b5a4b7af6ebac33aeb957a8194",
+          "stellar_expert_url": "https://stellar.expert/explorer/testnet/tx/3771f3f9bbf58ddcb1926964666e6509bdf565b5a4b7af6ebac33aeb957a8194",
+          "data_key": "dp:1:c5a8229d:ENTRY",
+          "data_value": "3b4456ef48b04646335d19a515130a582514b7a6cdb46ee629cb8173899716c8",
+          "participant": "GAZABL3H5A45BS5HPSCFZ3BGZPBUGTNQJ3LZICDSA3KXTKMO465GKOXC",
+          "payment_xlm": "0.01"
+        },
+        {
+          "event": "ENTER",
+          "tx_hash": "38c917b83f3d3c1d0e1472e8f521409407b8618b441947cc40b545ee37e64f24",
+          "ledger": 6550997,
+          "created_at": "2027-01-01T04:44:08Z",
+          "horizon_url": "https://horizon-testnet.stellar.org/transactions/38c917b83f3d3c1d0e1472e8f521409407b8618b441947cc40b545ee37e64f24",
+          "stellar_expert_url": "https://stellar.expert/explorer/testnet/tx/38c917b83f3d3c1d0e1472e8f521409407b8618b441947cc40b545ee37e64f24",
+          "data_key": "dp:1:c5a8229d:ENTRY",
+          "data_value": "e10a965b6187b035d72638e968d0c6ee6a371c79ac83ec802f50f54340c6c00d",
+          "participant": "GBYEE7QJKBGJ5XCDR4DQSTP73FMFXCVTG6CRJNF7KIE7M77J5AMGKXKS",
+          "payment_xlm": "0.01"
+        },
+        {
+          "event": "ENTER",
+          "tx_hash": "bf0805ee75125c88eee722930efef0752931c593cdb5816648d95c662b3bed68",
+          "ledger": 6550998,
+          "created_at": "2027-01-01T04:44:13Z",
+          "horizon_url": "https://horizon-testnet.stellar.org/transactions/bf0805ee75125c88eee722930efef0752931c593cdb5816648d95c662b3bed68",
+          "stellar_expert_url": "https://stellar.expert/explorer/testnet/tx/bf0805ee75125c88eee722930efef0752931c593cdb5816648d95c662b3bed68",
+          "data_key": "dp:1:c5a8229d:ENTRY",
+          "data_value": "a72483e06b0d5cb875f5c8ac1ff7a0d2fedc88157c7bf9fd264943d3f1b7e1d8",
+          "participant": "GDQKSNSGLBJZSHCTAJEAOQ625BDG274KVVSQGMLQPJBOYCFBJM25RWBP",
+          "payment_xlm": "0.01"
+        },
+        {
+          "event": "REVEAL",
+          "tx_hash": "3a4e8234c74f79b6a2dc6eb5ecabe89ec20c24deae3d57242bf2cf0364c03269",
+          "ledger": 6550999,
+          "created_at": "2027-01-01T04:44:18Z",
+          "horizon_url": "https://horizon-testnet.stellar.org/transactions/3a4e8234c74f79b6a2dc6eb5ecabe89ec20c24deae3d57242bf2cf0364c03269",
+          "stellar_expert_url": "https://stellar.expert/explorer/testnet/tx/3a4e8234c74f79b6a2dc6eb5ecabe89ec20c24deae3d57242bf2cf0364c03269",
+          "data_key": "dp:1:c5a8229d:REVEAL",
+          "data_value": "a3691700d7b0d691ab76e68eb740a49be7bcbdf052096fd78e44c029d632583b"
+        },
+        {
+          "event": "SETTLE",
+          "tx_hash": "41b6a0cdae07429b711dac1b9aed5d28abcc0c300636c10c79c69a296cd89730",
+          "ledger": 6551000,
+          "created_at": "2027-01-01T04:44:23Z",
+          "horizon_url": "https://horizon-testnet.stellar.org/transactions/41b6a0cdae07429b711dac1b9aed5d28abcc0c300636c10c79c69a296cd89730",
+          "stellar_expert_url": "https://stellar.expert/explorer/testnet/tx/41b6a0cdae07429b711dac1b9aed5d28abcc0c300636c10c79c69a296cd89730",
+          "data_key": "dp:1:c5a8229d:SETTLE",
+          "data_value": "9fd4963fdf32939949e2f9f723d4304b3d26243616170a7e49451a1c04714eb7"
+        }
+      ],
+      "verify_command": "python3 cli.py verify --draw-id c5a8229d --organizer GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW",
+      "verification": {
+        "draw_id": "c5a8229d",
+        "organizer": "GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW",
+        "status": "PASS",
+        "final_state": "SETTLED",
+        "participants": [
+          "GAZABL3H5A45BS5HPSCFZ3BGZPBUGTNQJ3LZICDSA3KXTKMO465GKOXC",
+          "GBYEE7QJKBGJ5XCDR4DQSTP73FMFXCVTG6CRJNF7KIE7M77J5AMGKXKS",
+          "GDQKSNSGLBJZSHCTAJEAOQ625BDG274KVVSQGMLQPJBOYCFBJM25RWBP"
+        ],
+        "participant_count": 3,
+        "winners": [
+          "GDQKSNSGLBJZSHCTAJEAOQ625BDG274KVVSQGMLQPJBOYCFBJM25RWBP"
+        ],
+        "seed_hex": "a3691700d7b0d691ab76e68eb740a49be7bcbdf052096fd78e44c029d632583b",
+        "commitment": "14d5e6a5d639de729b28750d81374445dc1d55af213288549a9b4f430ae59211",
+        "result_digest": "9fd4963fdf32939949e2f9f723d4304b3d26243616170a7e49451a1c04714eb7",
+        "cancel_reason": null,
+        "checks": [
+          {
+            "name": "known_event_types",
+            "ok": true,
+            "detail": ""
+          },
+          {
+            "name": "commit_present_single",
+            "ok": true,
+            "detail": "found 1 COMMIT record(s), need exactly 1"
+          },
+          {
+            "name": "commit_by_organizer_and_well_formed",
+            "ok": true,
+            "detail": "source=GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW value_len=64"
+          },
+          {
+            "name": "commit_is_first_event",
+            "ok": true,
+            "detail": ""
+          },
+          {
+            "name": "reveal_matches_commitment",
+            "ok": true,
+            "detail": "SHA-256(seed) == commitment"
+          },
+          {
+            "name": "settle_digest_matches_derivation",
+            "ok": true,
+            "detail": "on-chain SETTLE digest == SHA-256(canonical result JSON)"
+          },
+          {
+            "name": "winner_in_participants",
+            "ok": true,
+            "detail": "1 winner(s) among 3 participant(s)"
+          }
+        ],
+        "errors": [],
+        "events": [
+          {
+            "type": "COMMIT",
+            "source": "GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW",
+            "value": "14d5e6a5d639de729b28750d81374445dc1d55af213288549a9b4f430ae59211",
+            "tx_hash": "ad6e2dee6a81ffd218f78fae3fc7ead4687694ec29579e23ffd884363a597fb8",
+            "ledger": 6550995,
+            "created_at": "2027-01-01T04:43:58Z"
+          },
+          {
+            "type": "ENTER",
+            "source": "GAZABL3H5A45BS5HPSCFZ3BGZPBUGTNQJ3LZICDSA3KXTKMO465GKOXC",
+            "value": "3b4456ef48b04646335d19a515130a582514b7a6cdb46ee629cb8173899716c8",
+            "tx_hash": "3771f3f9bbf58ddcb1926964666e6509bdf565b5a4b7af6ebac33aeb957a8194",
+            "ledger": 6550996,
+            "created_at": "2027-01-01T04:44:03Z"
+          },
+          {
+            "type": "ENTER",
+            "source": "GBYEE7QJKBGJ5XCDR4DQSTP73FMFXCVTG6CRJNF7KIE7M77J5AMGKXKS",
+            "value": "e10a965b6187b035d72638e968d0c6ee6a371c79ac83ec802f50f54340c6c00d",
+            "tx_hash": "38c917b83f3d3c1d0e1472e8f521409407b8618b441947cc40b545ee37e64f24",
+            "ledger": 6550997,
+            "created_at": "2027-01-01T04:44:08Z"
+          },
+          {
+            "type": "ENTER",
+            "source": "GDQKSNSGLBJZSHCTAJEAOQ625BDG274KVVSQGMLQPJBOYCFBJM25RWBP",
+            "value": "a72483e06b0d5cb875f5c8ac1ff7a0d2fedc88157c7bf9fd264943d3f1b7e1d8",
+            "tx_hash": "bf0805ee75125c88eee722930efef0752931c593cdb5816648d95c662b3bed68",
+            "ledger": 6550998,
+            "created_at": "2027-01-01T04:44:13Z"
+          },
+          {
+            "type": "REVEAL",
+            "source": "GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW",
+            "value": "a3691700d7b0d691ab76e68eb740a49be7bcbdf052096fd78e44c029d632583b",
+            "tx_hash": "3a4e8234c74f79b6a2dc6eb5ecabe89ec20c24deae3d57242bf2cf0364c03269",
+            "ledger": 6550999,
+            "created_at": "2027-01-01T04:44:18Z"
+          },
+          {
+            "type": "SETTLE",
+            "source": "GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW",
+            "value": "9fd4963fdf32939949e2f9f723d4304b3d26243616170a7e49451a1c04714eb7",
+            "tx_hash": "41b6a0cdae07429b711dac1b9aed5d28abcc0c300636c10c79c69a296cd89730",
+            "ledger": 6551000,
+            "created_at": "2027-01-01T04:44:23Z"
+          }
+        ]
+      }
+    },
+    "invalid_reveal_cancelled": {
+      "draw_id": "2ab83db3",
+      "description": "Edge case: COMMIT -> ENTER x2 -> invalid REVEAL -> CANCEL",
+      "winner_count": 1,
+      "commitment_sha256_of_seed": "b3a3de9db1d72d85269f209937245543d2d2d04052284a01f348f961ae02f384",
+      "invalid_seed_hex_revealed": "d2887c970b65a1585f61a24cfc66c4228539542592be0255b49d2b8655ac5daf",
+      "participants": [
+        "GAZABL3H5A45BS5HPSCFZ3BGZPBUGTNQJ3LZICDSA3KXTKMO465GKOXC",
+        "GBYEE7QJKBGJ5XCDR4DQSTP73FMFXCVTG6CRJNF7KIE7M77J5AMGKXKS"
+      ],
+      "winner": null,
+      "winners": [],
+      "result_digest": null,
+      "transaction_count": 5,
+      "transactions": [
+        {
+          "event": "COMMIT",
+          "tx_hash": "aebacbf71a6f668ecd63476a1cf42ee87165eb95892dab41ff817af7672dc688",
+          "ledger": 6551001,
+          "created_at": "2027-01-01T04:44:28Z",
+          "horizon_url": "https://horizon-testnet.stellar.org/transactions/aebacbf71a6f668ecd63476a1cf42ee87165eb95892dab41ff817af7672dc688",
+          "stellar_expert_url": "https://stellar.expert/explorer/testnet/tx/aebacbf71a6f668ecd63476a1cf42ee87165eb95892dab41ff817af7672dc688",
+          "data_key": "dp:1:2ab83db3:COMMIT:1",
+          "data_value": "b3a3de9db1d72d85269f209937245543d2d2d04052284a01f348f961ae02f384",
+          "winner_count": 1
+        },
+        {
+          "event": "ENTER",
+          "tx_hash": "c1fd495958ac394195591a1fbeb6388e36c96f56b255497b8c455f9d5135f3ce",
+          "ledger": 6551002,
+          "created_at": "2027-01-01T04:44:33Z",
+          "horizon_url": "https://horizon-testnet.stellar.org/transactions/c1fd495958ac394195591a1fbeb6388e36c96f56b255497b8c455f9d5135f3ce",
+          "stellar_expert_url": "https://stellar.expert/explorer/testnet/tx/c1fd495958ac394195591a1fbeb6388e36c96f56b255497b8c455f9d5135f3ce",
+          "data_key": "dp:1:2ab83db3:ENTRY",
+          "data_value": "809c94d21bc2a0f37464c340b8fbf62c4aa72f50995a1d265ba381dce26563e4",
+          "participant": "GAZABL3H5A45BS5HPSCFZ3BGZPBUGTNQJ3LZICDSA3KXTKMO465GKOXC",
+          "payment_xlm": "0.01"
+        },
+        {
+          "event": "ENTER",
+          "tx_hash": "6e89a63e1588f83cd2c87d70b0098dc74f12cefda655dbbd3e1cbd84cd39e666",
+          "ledger": 6551003,
+          "created_at": "2027-01-01T04:44:38Z",
+          "horizon_url": "https://horizon-testnet.stellar.org/transactions/6e89a63e1588f83cd2c87d70b0098dc74f12cefda655dbbd3e1cbd84cd39e666",
+          "stellar_expert_url": "https://stellar.expert/explorer/testnet/tx/6e89a63e1588f83cd2c87d70b0098dc74f12cefda655dbbd3e1cbd84cd39e666",
+          "data_key": "dp:1:2ab83db3:ENTRY",
+          "data_value": "bff0be9f8c4ef9a12aefc234c6482de271d2a88885f684c375b908b1f892f504",
+          "participant": "GBYEE7QJKBGJ5XCDR4DQSTP73FMFXCVTG6CRJNF7KIE7M77J5AMGKXKS",
+          "payment_xlm": "0.01"
+        },
+        {
+          "event": "REVEAL",
+          "tx_hash": "4b1d3f7687ff4db03ae77be1bed698287cf29f84eade7b4ed1f129c601399a05",
+          "ledger": 6551004,
+          "created_at": "2027-01-01T04:44:43Z",
+          "horizon_url": "https://horizon-testnet.stellar.org/transactions/4b1d3f7687ff4db03ae77be1bed698287cf29f84eade7b4ed1f129c601399a05",
+          "stellar_expert_url": "https://stellar.expert/explorer/testnet/tx/4b1d3f7687ff4db03ae77be1bed698287cf29f84eade7b4ed1f129c601399a05",
+          "data_key": "dp:1:2ab83db3:REVEAL",
+          "data_value": "d2887c970b65a1585f61a24cfc66c4228539542592be0255b49d2b8655ac5daf",
+          "note": "intentional invalid reveal: seed does not hash to the commitment"
+        },
+        {
+          "event": "CANCEL",
+          "tx_hash": "03a77052f71c1fede3a5146618c1266efc374920fdc32638d827ef5c1abfe7d8",
+          "ledger": 6551005,
+          "created_at": "2027-01-01T04:44:48Z",
+          "horizon_url": "https://horizon-testnet.stellar.org/transactions/03a77052f71c1fede3a5146618c1266efc374920fdc32638d827ef5c1abfe7d8",
+          "stellar_expert_url": "https://stellar.expert/explorer/testnet/tx/03a77052f71c1fede3a5146618c1266efc374920fdc32638d827ef5c1abfe7d8",
+          "data_key": "dp:1:2ab83db3:CANCEL",
+          "data_value": "cancelled:invalid_reveal",
+          "reason": "invalid_reveal",
+          "note": "draw cancelled after invalid reveal; never settled"
+        }
+      ],
+      "verify_command": "python3 cli.py verify --draw-id 2ab83db3 --organizer GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW",
+      "verification": {
+        "draw_id": "2ab83db3",
+        "organizer": "GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW",
+        "status": "PASS",
+        "final_state": "CANCELLED",
+        "participants": [
+          "GAZABL3H5A45BS5HPSCFZ3BGZPBUGTNQJ3LZICDSA3KXTKMO465GKOXC",
+          "GBYEE7QJKBGJ5XCDR4DQSTP73FMFXCVTG6CRJNF7KIE7M77J5AMGKXKS"
+        ],
+        "participant_count": 2,
+        "winners": [],
+        "seed_hex": "d2887c970b65a1585f61a24cfc66c4228539542592be0255b49d2b8655ac5daf",
+        "commitment": "b3a3de9db1d72d85269f209937245543d2d2d04052284a01f348f961ae02f384",
+        "result_digest": null,
+        "cancel_reason": "invalid_reveal",
+        "checks": [
+          {
+            "name": "known_event_types",
+            "ok": true,
+            "detail": ""
+          },
+          {
+            "name": "commit_present_single",
+            "ok": true,
+            "detail": "found 1 COMMIT record(s), need exactly 1"
+          },
+          {
+            "name": "commit_by_organizer_and_well_formed",
+            "ok": true,
+            "detail": "source=GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW value_len=64"
+          },
+          {
+            "name": "commit_is_first_event",
+            "ok": true,
+            "detail": ""
+          },
+          {
+            "name": "reveal_matches_commitment",
+            "ok": false,
+            "detail": "revealed seed does NOT hash to the committed value"
+          },
+          {
+            "name": "cancel_valid",
+            "ok": true,
+            "detail": "reason=invalid_reveal"
+          }
+        ],
+        "errors": [],
+        "events": [
+          {
+            "type": "COMMIT",
+            "source": "GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW",
+            "value": "b3a3de9db1d72d85269f209937245543d2d2d04052284a01f348f961ae02f384",
+            "tx_hash": "aebacbf71a6f668ecd63476a1cf42ee87165eb95892dab41ff817af7672dc688",
+            "ledger": 6551001,
+            "created_at": "2027-01-01T04:44:28Z"
+          },
+          {
+            "type": "ENTER",
+            "source": "GAZABL3H5A45BS5HPSCFZ3BGZPBUGTNQJ3LZICDSA3KXTKMO465GKOXC",
+            "value": "809c94d21bc2a0f37464c340b8fbf62c4aa72f50995a1d265ba381dce26563e4",
+            "tx_hash": "c1fd495958ac394195591a1fbeb6388e36c96f56b255497b8c455f9d5135f3ce",
+            "ledger": 6551002,
+            "created_at": "2027-01-01T04:44:33Z"
+          },
+          {
+            "type": "ENTER",
+            "source": "GBYEE7QJKBGJ5XCDR4DQSTP73FMFXCVTG6CRJNF7KIE7M77J5AMGKXKS",
+            "value": "bff0be9f8c4ef9a12aefc234c6482de271d2a88885f684c375b908b1f892f504",
+            "tx_hash": "6e89a63e1588f83cd2c87d70b0098dc74f12cefda655dbbd3e1cbd84cd39e666",
+            "ledger": 6551003,
+            "created_at": "2027-01-01T04:44:38Z"
+          },
+          {
+            "type": "REVEAL",
+            "source": "GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW",
+            "value": "d2887c970b65a1585f61a24cfc66c4228539542592be0255b49d2b8655ac5daf",
+            "tx_hash": "4b1d3f7687ff4db03ae77be1bed698287cf29f84eade7b4ed1f129c601399a05",
+            "ledger": 6551004,
+            "created_at": "2027-01-01T04:44:43Z"
+          },
+          {
+            "type": "CANCEL",
+            "source": "GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW",
+            "value": "cancelled:invalid_reveal",
+            "tx_hash": "03a77052f71c1fede3a5146618c1266efc374920fdc32638d827ef5c1abfe7d8",
+            "ledger": 6551005,
+            "created_at": "2027-01-01T04:44:48Z"
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "testnet_accounts": 4,
+    "protocol_transactions": 11,
+    "draws": 2,
+    "draws_settled": 1,
+    "draws_cancelled_after_invalid_reveal": 1,
+    "participants_in_happy_path": 3
+  }
+}
