@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DrawProof Stellar — Testnet Explorer</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; padding: 2rem 1rem 4rem; background: #0b1020; color: #e6e9f2;
+         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.5; }
+  main { max-width: 1080px; margin: 0 auto; }
+  h1 { margin: 0 0 .25rem; font-size: 1.9rem; }
+  h2 { margin-top: 0; }
+  h3 { margin: 1rem 0 .35rem; font-size: .95rem; color: #9fb0d0; text-transform: uppercase; letter-spacing: .04em; }
+  .muted { color: #8b97b3; }
+  .card { background: #131a30; border: 1px solid #243057; border-radius: 14px; padding: 1.4rem 1.5rem; margin: 1.5rem 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .82rem; word-break: break-all; }
+  .small { font-size: .78rem; }
+  table { width: 100%; border-collapse: collapse; font-size: .85rem; }
+  th, td { text-align: left; padding: .45rem .5rem; border-bottom: 1px solid #223055; vertical-align: top; }
+  .tablewrap { overflow-x: auto; }
+  a { color: #7cc4ff; }
+  code { background: #1b2444; padding: .1rem .35rem; border-radius: 6px; font-size: .82rem; }
+  .tag { background: #1e3a6b; color: #bcd6ff; padding: .12rem .5rem; border-radius: 999px; font-size: .75rem; }
+  .badge { padding: .1rem .55rem; border-radius: 999px; font-weight: 600; font-size: .8rem; }
+  .badge.ok, .ok { color: #6ee7a8; }
+  .badge.bad, .bad { color: #ff8b8b; }
+  .checks { list-style: none; padding: 0; margin: .3rem 0 0; font-size: .85rem; }
+  .checks li { padding: .2rem 0; }
+  .stats { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1rem 0 0; }
+  .stat { background: #131a30; border: 1px solid #243057; border-radius: 12px; padding: .7rem 1rem; min-width: 130px; }
+  .stat b { display: block; font-size: 1.4rem; }
+  footer { margin-top: 2.5rem; color: #7a86a3; font-size: .8rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>DrawProof Stellar <span class="badge ok">Testnet</span></h1>
+  <p class="muted">Verifiable commit-reveal raffle on <strong>Stellar Testnet</strong> · protocol <code>drawproof-stellar/v1</code> · generated 2027-01-01T04:44:48Z</p>
+  <div class="stats">
+    <div class="stat"><b>11</b>Testnet transactions</div>
+    <div class="stat"><b>4</b>Friendbot accounts</div>
+    <div class="stat"><b>2</b>Draws anchored</div>
+    <div class="stat"><b>1</b>Settled</div>
+    <div class="stat"><b>1</b>Cancelled (invalid reveal)</div>
+  </div>
+  
+<section class="card">
+  <h2>Draw A — Complete commit-reveal raffle</h2>
+  <p class="muted">Draw ID <code>c5a8229d</code> ·
+     status <span class="badge ok">PASS</span> ·
+     final state <strong>SETTLED</strong></p>
+  <div class="grid">
+    <div><h3>Commitment</h3><p class="mono">14d5e6a5d639de729b28750d81374445dc1d55af213288549a9b4f430ae59211</p></div>
+    <div><h3>Revealed seed</h3><p class="mono">a3691700d7b0d691ab76e68eb740a49be7bcbdf052096fd78e44c029d632583b</p></div>
+    <div><h3>Result digest</h3><p class="mono">9fd4963fdf32939949e2f9f723d4304b3d26243616170a7e49451a1c04714eb7</p></div>
+  </div>
+  <div class="grid">
+    <div><h3>Participants (3)</h3><p class="mono small">GAZABL3H5A45BS5HPSCFZ3BGZPBUGTNQJ3LZICDSA3KXTKMO465GKOXC<br>GBYEE7QJKBGJ5XCDR4DQSTP73FMFXCVTG6CRJNF7KIE7M77J5AMGKXKS<br>GDQKSNSGLBJZSHCTAJEAOQ625BDG274KVVSQGMLQPJBOYCFBJM25RWBP</p></div>
+    <div><h3>Winner(s)</h3><p class="mono small">GDQKSNSGLBJZSHCTAJEAOQ625BDG274KVVSQGMLQPJBOYCFBJM25RWBP</p></div>
+  </div>
+  <h3>On-chain transactions (6)</h3>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Event</th><th>Ledger</th><th>Created (UTC)</th><th>Transaction hash</th><th>Explorer</th></tr></thead>
+    <tbody><tr><td><span class='tag'>COMMIT</span></td><td>6550995</td><td>2027-01-01T04:43:58Z</td><td class='mono'>ad6e2dee6a81ffd218f78fae3fc7ead4687694ec29579e23ffd884363a597fb8</td><td><a href='https://stellar.expert/explorer/testnet/tx/ad6e2dee6a81ffd218f78fae3fc7ead4687694ec29579e23ffd884363a597fb8' target='_blank' rel='noopener'>stellar.expert ↗</a></td></tr><tr><td><span class='tag'>ENTER</span></td><td>6550996</td><td>2027-01-01T04:44:03Z</td><td class='mono'>3771f3f9bbf58ddcb1926964666e6509bdf565b5a4b7af6ebac33aeb957a8194</td><td><a href='https://stellar.expert/explorer/testnet/tx/3771f3f9bbf58ddcb1926964666e6509bdf565b5a4b7af6ebac33aeb957a8194' target='_blank' rel='noopener'>stellar.expert ↗</a></td></tr><tr><td><span class='tag'>ENTER</span></td><td>6550997</td><td>2027-01-01T04:44:08Z</td><td class='mono'>38c917b83f3d3c1d0e1472e8f521409407b8618b441947cc40b545ee37e64f24</td><td><a href='https://stellar.expert/explorer/testnet/tx/38c917b83f3d3c1d0e1472e8f521409407b8618b441947cc40b545ee37e64f24' target='_blank' rel='noopener'>stellar.expert ↗</a></td></tr><tr><td><span class='tag'>ENTER</span></td><td>6550998</td><td>2027-01-01T04:44:13Z</td><td class='mono'>bf0805ee75125c88eee722930efef0752931c593cdb5816648d95c662b3bed68</td><td><a href='https://stellar.expert/explorer/testnet/tx/bf0805ee75125c88eee722930efef0752931c593cdb5816648d95c662b3bed68' target='_blank' rel='noopener'>stellar.expert ↗</a></td></tr><tr><td><span class='tag'>REVEAL</span></td><td>6550999</td><td>2027-01-01T04:44:18Z</td><td class='mono'>3a4e8234c74f79b6a2dc6eb5ecabe89ec20c24deae3d57242bf2cf0364c03269</td><td><a href='https://stellar.expert/explorer/testnet/tx/3a4e8234c74f79b6a2dc6eb5ecabe89ec20c24deae3d57242bf2cf0364c03269' target='_blank' rel='noopener'>stellar.expert ↗</a></td></tr><tr><td><span class='tag'>SETTLE</span></td><td>6551000</td><td>2027-01-01T04:44:23Z</td><td class='mono'>41b6a0cdae07429b711dac1b9aed5d28abcc0c300636c10c79c69a296cd89730</td><td><a href='https://stellar.expert/explorer/testnet/tx/41b6a0cdae07429b711dac1b9aed5d28abcc0c300636c10c79c69a296cd89730' target='_blank' rel='noopener'>stellar.expert ↗</a></td></tr></tbody>
+  </table></div>
+  <h3>Verification checks</h3>
+  <ul class="checks"><li><span class='ok'>PASS</span> <code>known_event_types</code> </li><li><span class='ok'>PASS</span> <code>commit_present_single</code> found 1 COMMIT record(s), need exactly 1</li><li><span class='ok'>PASS</span> <code>commit_by_organizer_and_well_formed</code> source=GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW value_len=64</li><li><span class='ok'>PASS</span> <code>commit_is_first_event</code> </li><li><span class='ok'>PASS</span> <code>reveal_matches_commitment</code> SHA-256(seed) == commitment</li><li><span class='ok'>PASS</span> <code>settle_digest_matches_derivation</code> on-chain SETTLE digest == SHA-256(canonical result JSON)</li><li><span class='ok'>PASS</span> <code>winner_in_participants</code> 1 winner(s) among 3 participant(s)</li></ul>
+  <p class="muted">Verify yourself: <code>python3 cli.py verify --draw-id c5a8229d --organizer GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW</code></p>
+</section>
+<section class="card">
+  <h2>Draw B — Invalid reveal &amp; cancellation</h2>
+  <p class="muted">Draw ID <code>2ab83db3</code> ·
+     status <span class="badge ok">PASS</span> ·
+     final state <strong>CANCELLED</strong></p>
+  <div class="grid">
+    <div><h3>Commitment</h3><p class="mono">b3a3de9db1d72d85269f209937245543d2d2d04052284a01f348f961ae02f384</p></div>
+    <div><h3>Revealed seed</h3><p class="mono">d2887c970b65a1585f61a24cfc66c4228539542592be0255b49d2b8655ac5daf</p></div>
+    <div><h3>Result digest</h3><p class="mono">—</p></div>
+  </div>
+  <div class="grid">
+    <div><h3>Participants (2)</h3><p class="mono small">GAZABL3H5A45BS5HPSCFZ3BGZPBUGTNQJ3LZICDSA3KXTKMO465GKOXC<br>GBYEE7QJKBGJ5XCDR4DQSTP73FMFXCVTG6CRJNF7KIE7M77J5AMGKXKS</p></div>
+    <div><h3>Winner(s)</h3><p class="mono small">—</p></div>
+  </div>
+  <h3>On-chain transactions (5)</h3>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Event</th><th>Ledger</th><th>Created (UTC)</th><th>Transaction hash</th><th>Explorer</th></tr></thead>
+    <tbody><tr><td><span class='tag'>COMMIT</span></td><td>6551001</td><td>2027-01-01T04:44:28Z</td><td class='mono'>aebacbf71a6f668ecd63476a1cf42ee87165eb95892dab41ff817af7672dc688</td><td><a href='https://stellar.expert/explorer/testnet/tx/aebacbf71a6f668ecd63476a1cf42ee87165eb95892dab41ff817af7672dc688' target='_blank' rel='noopener'>stellar.expert ↗</a></td></tr><tr><td><span class='tag'>ENTER</span></td><td>6551002</td><td>2027-01-01T04:44:33Z</td><td class='mono'>c1fd495958ac394195591a1fbeb6388e36c96f56b255497b8c455f9d5135f3ce</td><td><a href='https://stellar.expert/explorer/testnet/tx/c1fd495958ac394195591a1fbeb6388e36c96f56b255497b8c455f9d5135f3ce' target='_blank' rel='noopener'>stellar.expert ↗</a></td></tr><tr><td><span class='tag'>ENTER</span></td><td>6551003</td><td>2027-01-01T04:44:38Z</td><td class='mono'>6e89a63e1588f83cd2c87d70b0098dc74f12cefda655dbbd3e1cbd84cd39e666</td><td><a href='https://stellar.expert/explorer/testnet/tx/6e89a63e1588f83cd2c87d70b0098dc74f12cefda655dbbd3e1cbd84cd39e666' target='_blank' rel='noopener'>stellar.expert ↗</a></td></tr><tr><td><span class='tag'>REVEAL</span></td><td>6551004</td><td>2027-01-01T04:44:43Z</td><td class='mono'>4b1d3f7687ff4db03ae77be1bed698287cf29f84eade7b4ed1f129c601399a05</td><td><a href='https://stellar.expert/explorer/testnet/tx/4b1d3f7687ff4db03ae77be1bed698287cf29f84eade7b4ed1f129c601399a05' target='_blank' rel='noopener'>stellar.expert ↗</a></td></tr><tr><td><span class='tag'>CANCEL</span></td><td>6551005</td><td>2027-01-01T04:44:48Z</td><td class='mono'>03a77052f71c1fede3a5146618c1266efc374920fdc32638d827ef5c1abfe7d8</td><td><a href='https://stellar.expert/explorer/testnet/tx/03a77052f71c1fede3a5146618c1266efc374920fdc32638d827ef5c1abfe7d8' target='_blank' rel='noopener'>stellar.expert ↗</a></td></tr></tbody>
+  </table></div>
+  <h3>Verification checks</h3>
+  <ul class="checks"><li><span class='ok'>PASS</span> <code>known_event_types</code> </li><li><span class='ok'>PASS</span> <code>commit_present_single</code> found 1 COMMIT record(s), need exactly 1</li><li><span class='ok'>PASS</span> <code>commit_by_organizer_and_well_formed</code> source=GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW value_len=64</li><li><span class='ok'>PASS</span> <code>commit_is_first_event</code> </li><li><span class='bad'>FAIL</span> <code>reveal_matches_commitment</code> revealed seed does NOT hash to the committed value</li><li><span class='ok'>PASS</span> <code>cancel_valid</code> reason=invalid_reveal</li></ul>
+  <p class="muted">Verify yourself: <code>python3 cli.py verify --draw-id 2ab83db3 --organizer GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW</code></p>
+</section>
+  <section class="card">
+    <h2>Accounts (public keys only)</h2>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Role</th><th>Public key</th><th>Explorer</th></tr></thead>
+      <tbody><tr><td>organizer</td><td class='mono'>GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW</td><td><a href='https://stellar.expert/explorer/testnet/account/GBMK75A7Z3R5SU72D7FR24VJCLHRKINTMJVXGHH5BGWHHPN6SPSEWBGW' target='_blank' rel='noopener'>stellar.expert ↗</a></td></tr><tr><td>participant_1</td><td class='mono'>GAZABL3H5A45BS5HPSCFZ3BGZPBUGTNQJ3LZICDSA3KXTKMO465GKOXC</td><td><a href='https://stellar.expert/explorer/testnet/account/GAZABL3H5A45BS5HPSCFZ3BGZPBUGTNQJ3LZICDSA3KXTKMO465GKOXC' target='_blank' rel='noopener'>stellar.expert ↗</a></td></tr><tr><td>participant_2</td><td class='mono'>GBYEE7QJKBGJ5XCDR4DQSTP73FMFXCVTG6CRJNF7KIE7M77J5AMGKXKS</td><td><a href='https://stellar.expert/explorer/testnet/account/GBYEE7QJKBGJ5XCDR4DQSTP73FMFXCVTG6CRJNF7KIE7M77J5AMGKXKS' target='_blank' rel='noopener'>stellar.expert ↗</a></td></tr><tr><td>participant_3</td><td class='mono'>GDQKSNSGLBJZSHCTAJEAOQ625BDG274KVVSQGMLQPJBOYCFBJM25RWBP</td><td><a href='https://stellar.expert/explorer/testnet/account/GDQKSNSGLBJZSHCTAJEAOQ625BDG274KVVSQGMLQPJBOYCFBJM25RWBP' target='_blank' rel='noopener'>stellar.expert ↗</a></td></tr></tbody>
+    </table></div>
+    <p class="muted">Secret keys were generated in memory and never written to disk, git, logs, or this page.</p>
+  </section>
+  <footer>DrawProof Stellar · MIT License · data source: Horizon Testnet (https://horizon-testnet.stellar.org) · raw manifest: <code>docs/testnet-proof.json</code></footer>
+</main>
+</body>
+</html>
